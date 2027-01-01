@@ -1,0 +1,143 @@
+# page	topic on numblitz.app	name	who can practice
+algebra/compound.htm	misc/functions?part=3	Composite Functions	members
+algebra/distance.htm	misc/slope_midpoint_distance?part=6	Slope, Midpoint & Distance	members
+algebra/imaginary.htm	misc/powers_of_i	Imaginary & Complex Numbers	members
+algebra/inverse.htm	misc/functions?part=4	Inverse Functions	members
+algebra/matrices.htm	misc/matrices	Matrices	members
+algebra/mod.htm	misc/remainders	Remainders	everyone
+algebra/parabola.htm	misc/quadratic_roots	Quadratic Equations	members
+algebra/slope.htm	misc/slope_midpoint_distance?part=2	Slope, Midpoint & Distance	members
+algebra/solve.htm	misc/two_equations	Systems of Equations	everyone
+approx/add_series.htm	approximation/estimating_sums	Estimating Sums	everyone
+approx/cube_roots.htm	approximation/estimating_roots?part=2	Estimating Roots	members
+approx/e.htm	approximation/estimating_pi_and_e	Estimating π and e	members
+approx/mult_3nums.htm	approximation/estimating_products?part=2	Estimating Products	everyone
+approx/mult_num.htm	approximation/estimating_parts_of_100	Numbers Like 142857	members
+approx/multiply_2nums.htm	approximation/estimating_products	Estimating Products	everyone
+approx/pi.htm	approximation/estimating_pi_and_e	Estimating π and e	members
+approx/power.htm	approximation/estimating_powers	Estimating Powers	members
+approx/square_roots.htm	approximation/estimating_roots	Estimating Roots	members
+base_manipulations/add_2_base.htm	bases/addition_subtraction_bases	Addition & Subtraction with Bases	members
+base_manipulations/base_10_b.htm	bases/converting_between_bases?part=3	Converting Between Bases	members
+base_manipulations/base_10_frac.htm	bases/converting_between_bases?part=6	Converting Between Bases	members
+base_manipulations/fraction_base_dec.htm	bases/converting_between_bases?part=6	Converting Between Bases	members
+base_manipulations/base_2_4.htm	bases/special_base_conversions?part=1	Special Base Conversions	members
+base_manipulations/base_2_8.htm	bases/special_base_conversions?part=3	Special Base Conversions	members
+base_manipulations/base_3_9.htm	bases/special_base_conversions?part=5	Special Base Conversions	members
+base_manipulations/base_b_10.htm	bases/converting_between_bases?part=2	Converting Between Bases	members
+base_manipulations/mult_bases.htm	misc/multiply_divide_bases	Multiplication & Division with Bases	members
+basic_memorization/conversions.htm	misc/unit_conversions	Unit Conversions	everyone
+basic_memorization/cubes.htm	memorization/cubes_higher_powers	Cubes & Higher Powers	everyone
+basic_memorization/divisible.htm	memorization/divisibility_rules	Divisibility Rules	everyone
+basic_memorization/fract_dec_percent.htm	memorization/fractions_decimals_percents	Fractions, Decimals & Percents	everyone
+basic_memorization/order_operations.htm	misc/order_of_operations	Order of Operations	everyone
+basic_memorization/prime.htm	memorization/prime_numbers	Prime Numbers	everyone
+basic_memorization/roman.htm	memorization/roman_numerals	Roman Numerals	everyone
+basic_memorization/squares.htm	memorization/squares	Squares	everyone
+calculus/logs.htm	misc/logarithms	Logarithms	members
+fractions_decimals/a_ab.htm	fractions/multiplying_fractions_same_number_numerator	Multiplying: Same Number & Numerator	members
+fractions_decimals/ab_ba.htm	fractions/sum_of_reciprocals	Sum of Reciprocals	members
+fractions_decimals/add_3_frac2.htm	misc/telescoping_infinite_sums	Telescoping Sums & Products	members
+fractions_decimals/add_sub_frac.htm	fractions/adding_subtracting_fractions	Adding & Subtracting Fractions	everyone
+fractions_decimals/comp_frac.htm	fractions/comparing_fractions	Comparing Fractions	everyone
+fractions_decimals/mult_mixed.htm	fractions/multiplying_mixed_numbers_same_whole_numbers_fractions_add_to_1	Multiplying: Same Whole Numbers	members
+fractions_decimals/rep_dec1.htm	fractions/repeating_decimals?part=2	Repeating Decimals to Fractions	members
+fractions_decimals/rep_dec2.htm	fractions/repeating_decimals?part=3	Repeating Decimals to Fractions	members
+fractions_decimals/rep_dec3.htm	fractions/repeating_decimals?part=3	Repeating Decimals to Fractions	members
+geometry/circles.htm	misc/area_perimeter_volume?part=4	Area & Perimeter	everyone
+geometry/cubes.htm	misc/surface_area_volume?part=2	Surface Area & Volume	everyone
+geometry/cylinders.htm	misc/surface_area_volume?part=3	Surface Area & Volume	everyone
+geometry/determine_tri.htm	misc/triangle_inequality	Triangle Inequality	members
+geometry/diagonals.htm	misc/angles_polygons?part=5	Diagonals of a Polygon	everyone
+geometry/int_ext_angles.htm	misc/angles_polygons?part=3	Angles & Polygons	everyone
+geometry/parallel.htm	misc/area_perimeter_volume?part=3	Area & Perimeter	everyone
+geometry/polyhedrons.htm	misc/solids	Solids: Faces, Edges & Vertices	everyone
+geometry/rect_solids.htm	misc/surface_area_volume?part=2	Surface Area & Volume	everyone
+geometry/spheres.htm	misc/surface_area_volume?part=3	Surface Area & Volume	everyone
+geometry/square_rectangle.htm	misc/area_perimeter_volume?part=2	Area & Perimeter	everyone
+geometry/trapeziod.htm	misc/area_perimeter_volume?part=3	Area & Perimeter	everyone
+geometry/triangles.htm	misc/area_perimeter_volume?part=3	Area & Perimeter	everyone
+misc/cube_roots.htm	strategies/large_square_roots?part=2	Larger Roots	members
+misc/definitions.htm	misc/averages	Averages	everyone
+misc/div_factorial.htm	misc/factorials?part=4	Factorials	everyone
+misc/div_factorial2.htm	misc/factorials?part=4	Factorials	everyone
+misc/gcd.htm	misc/greatest_common_divisor	Greatest Common Divisor	everyone
+misc/heptagonal.htm	sequences/polygonal_numbers	Polygonal Numbers	members
+misc/hexagonal.htm	sequences/polygonal_numbers	Polygonal Numbers	members
+misc/lcm.htm	misc/least_common_multiple	Least Common Multiple	everyone
+misc/octagonal.htm	sequences/polygonal_numbers	Polygonal Numbers	members
+misc/pentagonal.htm	sequences/polygonal_numbers	Polygonal Numbers	members
+misc/percents.htm	fractions/percent_of_number	Percent of a Number	everyone
+misc/poly.htm	misc/vietas_formulas	Vieta’s Formulas	members
+misc/polygonal.htm	sequences/polygonal_numbers	Polygonal Numbers	members
+misc/pos_int_div.htm	misc/divisors?part=3	Divisors & Factors	everyone
+misc/pos_int_div2.htm	misc/divisors?part=4	Divisors & Factors	everyone
+misc/ratios.htm	misc/proportions	Proportions	everyone
+misc/rel_prime.htm	misc/relatively_prime	Relatively Prime Numbers	members
+misc/remainders.htm	misc/remainders	Remainders	everyone
+misc/square_roots.htm	strategies/large_square_roots	Larger Roots	members
+misc/triangular.htm	sequences/polygonal_numbers?part=3	Polygonal Numbers	members
+multiply_numbers/mult_1001.htm	multiplying/multiplying_by_101?part=4	Multiplying by 1001	everyone
+multiply_numbers/mult_101.htm	multiplying/multiplying_by_101	Multiplying by 101	everyone
+multiply_numbers/mult_11.htm	multiplying/multiplying_by_11	Multiplying by 11	everyone
+multiply_numbers/mult_111.htm	multiplying/multiplying_by_11?part=2	Multiplying by 111	everyone
+multiply_numbers/mult_12-19.htm	misc/digit_by_digit	Multiplying Digit by Digit	everyone
+multiply_numbers/mult_125.htm	multiplying/multiplying_by_125	Multiplying by 125	everyone
+multiply_numbers/mult_143.htm	multiplying/multiplying_by_143	Multiplying by 143	members
+multiply_numbers/mult_15.htm	multiplying/multiplying_by_15	Multiplying by 15	everyone
+multiply_numbers/mult_25.htm	multiplying/multiplying_by_25	Multiplying by 25	everyone
+multiply_numbers/mult_286.htm	multiplying/multiplying_by_143?part=2	Multiples of 143	members
+multiply_numbers/mult_429.htm	multiplying/multiplying_by_143?part=2	Multiples of 143	members
+multiply_numbers/mult_572.htm	multiplying/multiplying_by_143?part=2	Multiples of 143	members
+multiply_numbers/mult_715.htm	multiplying/multiplying_by_143?part=2	Multiples of 143	members
+multiply_numbers/mult_858.htm	multiplying/multiplying_by_143?part=2	Multiples of 143	members
+multiply_numbers/mult_5.htm	multiplying/multiplying_by_5	Multiplying by 5	everyone
+multiply_numbers/mult_50.htm	multiplying/multiplying_by_50	Multiplying by 50	everyone
+multiply_numbers/mult_75.htm	multiplying/multiplying_by_75	Multiplying by 75	everyone
+multiply_stategies/aa_10aa.htm	strategies/adding_squares	Adding Special Squares	members
+multiply_stategies/aa_2aa.htm	strategies/adding_squares	Adding Special Squares	members
+multiply_stategies/aa_3aa.htm	strategies/adding_squares	Adding Special Squares	members
+multiply_stategies/aa_7aa.htm	strategies/adding_squares	Adding Special Squares	members
+multiply_stategies/ab_bc.htm	strategies/distributive_property	Distributive Property	everyone
+multiply_stategies/add_2_squares.htm	strategies/adding_squares?part=2	Adding Special Squares	members
+multiply_stategies/diff_squares.htm	strategies/difference_of_squares	Difference of Squares	everyone
+multiply_stategies/double_half.htm	strategies/double_and_half	Double & Half Method	everyone
+multiply_stategies/foil.htm	strategies/2_digit_multiplication_foil	FOIL 2-Digit Multiplication	everyone
+multiply_stategies/mult_end_5.htm	strategies/multiplying_two_numbers_ending_in_5	Multiplying Two Numbers Ending in 5	everyone
+multiply_stategies/mult_last_add_10.htm	strategies/multiplying_same_tens_units_sum_to_10	Same Tens, Units Sum to 10	everyone
+multiply_stategies/mult_less_100.htm	strategies/multiplying_slightly_smaller_than_100	Near 100: Both Smaller	everyone
+multiply_stategies/mult_less_1000.htm	strategies/multiplying_slightly_smaller_than_100?part=2	Near 1000: Both Smaller	everyone
+multiply_stategies/mult_more_100.htm	strategies/multiplying_slightly_greater_than_100	Near 100: Both Greater	everyone
+multiply_stategies/mult_more_1000.htm	strategies/multiplying_slightly_greater_than_100?part=2	Near 1000: Both Greater	everyone
+multiply_stategies/mult_more_less_100.htm	strategies/multiplying_one_smaller_one_greater_than_100	Near 100: One of Each	members
+multiply_stategies/mult_tens_add_10.htm	strategies/multiplying_tens_sum_to_10_same_units	Tens Sum to 10, Same Units	everyone
+multiply_stategies/square_40-49.htm	strategies/squaring_40_to_50	Squaring Numbers 40–50	everyone
+multiply_stategies/square_5.htm	strategies/squaring_ending_in_5	Squaring Numbers Ending in 5	everyone
+multiply_stategies/square_50-59.htm	strategies/squaring_50_to_60	Squaring Numbers 50–60	everyone
+multiply_stategies/square_90-99.htm	strategies/multiplying_slightly_smaller_than_100	Squaring Numbers Near 100	everyone
+probability/arrange.htm	misc/counting_probability?part=4	Combinations & Permutations	everyone
+probability/balls.htm	misc/probability	Probability	everyone
+probability/binomial.htm	misc/binomial_theorem	Binomial Theorem	members
+probability/cards.htm	misc/probability	Probability	everyone
+probability/coins.htm	misc/probability	Probability	everyone
+probability/combinations.htm	misc/counting_probability?part=3	Combinations & Permutations	everyone
+probability/committee.htm	misc/counting_probability?part=3	Combinations & Permutations	everyone
+probability/dice.htm	misc/probability	Probability	everyone
+probability/factorial.htm	misc/factorials	Factorials	everyone
+probability/permutations.htm	misc/counting_probability?part=4	Combinations & Permutations	everyone
+probability/prob_to_odds.htm	misc/probability?part=3	Probability & Odds	everyone
+probability/words.htm	misc/arrangements?part=2	Arrangements	members
+sequences/add_dec_finite.htm	misc/geometric_sums	Geometric Series	members
+sequences/add_infinite.htm	misc/geometric_sums?part=2	Geometric Series	members
+sequences/add_odd.htm	sequences/sum_odds_1_to_n	Sum of Odds 1 to n	members
+sequences/add_seq_geo.htm	sequences/sum_arithmetic_sequence	Arithmetic Series	everyone
+sequences/add_squ_1.htm	sequences/sum_squares_cubes_1_to_n	Sum of Squares/Cubes 1 to n	members
+sequences/cub_seq_1.htm	sequences/sum_squares_cubes_1_to_n?part=2	Sum of Squares/Cubes 1 to n	members
+sequences/inc_1.htm	sequences/sum_1_to_n	Sum of 1 to n	everyone
+sequences/next_term.htm	sequences/arithmetic_sequence_nth_term	Nth Term of a Sequence	members
+sequences/nth_term.htm	sequences/arithmetic_sequence_nth_term	Nth Term of a Sequence	members
+trig/basic_memorizations.htm	misc/sine_cosine_tangent?part=5	Sine, Cosine & Tangent	members
+trig/circumscribed.htm	misc/triangle_area_formulas?part=3	Circumscribed Circles	members
+trig/inscribed.htm	misc/triangle_area_formulas?part=2	Inscribed Circles	members
+trig/radian_degree.htm	misc/angles_polygons?part=6	Radians & Degrees	everyone
+trig/triples.htm	misc/right_triangles?part=2	Pythagorean Theorem	members

@@ -1,0 +1,33 @@
+/* The NumBlitz notice. Every rule starts with #numblitz, so the page itself stays as it was. */
+#numblitz {
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 10;
+  right: 16px;
+  bottom: 16px;
+  width: 25em;
+  padding: 1.1em;
+  border: 2px solid #e49d8e;
+  border-radius: 1em;
+  background: #fff5f6;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+  color: #121014;
+  font: 14px/1.4 Verdana, Arial, Helvetica, sans-serif;
+  text-align: left;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+#numblitz a { color: #121014; text-decoration: none; }
+#numblitz .nb-text { display: flex; align-items: center; gap: 0.8em; padding-right: 1.5em; }
+#numblitz .nb-text span { display: block; }
+#numblitz .nb-text b { display: block; font-size: 1.1em; }
+#numblitz img { width: 3em; height: 3em; }
+#numblitz p { margin: 0.9em 0; }
+#numblitz .nb-go { display: block; padding: 0.7em; border-radius: 0.6em; background: #e49d8e; font-weight: bold; text-align: center; }
+#numblitz .nb-go:hover { background: #d8735a; }
+#numblitz button { position: absolute; top: 0.2em; right: 0.2em; width: 1.5em; height: 1.5em; padding: 0; border: 0; background: none; color: #121014; font: 1.6em/1 Arial, sans-serif; cursor: pointer; }
+/* Phones show these old pages zoomed out, so the notice needs larger letters there. */
+@media (max-device-width: 600px) {
+  #numblitz { right: 2vw; bottom: 2vw; left: 2vw; width: auto; font-size: 3.5vw; }
+}
+@media print { #numblitz { display: none; } }

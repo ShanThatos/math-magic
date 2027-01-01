@@ -1,0 +1,8 @@
+<link rel="stylesheet" href="/numblitz/notice.css">
+<div id="numblitz">
+<button type="button" aria-label="Close" onclick="this.parentNode.style.display='none';try{localStorage.numblitz='closed'}catch(e){}">&times;</button>
+<a class="nb-text" href="{link}"><img src="/numblitz/logo.svg" alt=""><span><b>{title}</b></span></a>
+<p>{text}</p>
+<a class="nb-go" href="{link}">{button}</a>
+</div>
+<script>try{if(localStorage.numblitz=='closed')document.getElementById('numblitz').style.display='none'}catch(e){}</script>
