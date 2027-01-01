@@ -1,33 +1,32 @@
-/* The NumBlitz notice. Every rule starts with #numblitz, so the page itself stays as it was. */
+/* The NumBlitz bar on top of each page. It can't be closed, pushes the page down
+   instead of covering it, and scrolls away with it (Shanth's choice).
+   Every rule starts with #numblitz, so the page itself stays as it was.
+   After a change, raise the number behind notice.css in notice.html. */
 #numblitz {
   box-sizing: border-box;
-  position: fixed;
-  z-index: 10;
-  right: 16px;
-  bottom: 16px;
-  width: 25em;
-  padding: 1.1em;
-  border: 2px solid #e49d8e;
-  border-radius: 1em;
-  background: #fff5f6;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin: -8px -8px 12px;
+  padding: 0.6em 1em;
+  background: #e49d8e;
   color: #121014;
-  font: 14px/1.4 Verdana, Arial, Helvetica, sans-serif;
+  font: 14px/1.35 Verdana, Arial, Helvetica, sans-serif;
   text-align: left;
   -webkit-text-size-adjust: none;
   text-size-adjust: none;
 }
 #numblitz a { color: #121014; text-decoration: none; }
-#numblitz .nb-text { display: flex; align-items: center; gap: 0.8em; padding-right: 1.5em; }
+#numblitz .nb-text { display: flex; flex: 1; align-items: center; gap: 0.8em; }
 #numblitz .nb-text span { display: block; }
 #numblitz .nb-text b { display: block; font-size: 1.1em; }
-#numblitz img { width: 3em; height: 3em; }
-#numblitz p { margin: 0.9em 0; }
-#numblitz .nb-go { display: block; padding: 0.7em; border-radius: 0.6em; background: #e49d8e; font-weight: bold; text-align: center; }
-#numblitz .nb-go:hover { background: #d8735a; }
-#numblitz button { position: absolute; top: 0.2em; right: 0.2em; width: 1.5em; height: 1.5em; padding: 0; border: 0; background: none; color: #121014; font: 1.6em/1 Arial, sans-serif; cursor: pointer; }
-/* Phones show these old pages zoomed out, so the notice needs larger letters there. */
+#numblitz .nb-text span span { font-size: 0.9em; }
+#numblitz img { flex: none; width: 2.6em; height: 2.6em; padding: 2px; border-radius: 0.7em; background: #fff; }
+#numblitz .nb-go { padding: 0.6em 1.1em; border-radius: 0.6em; background: #54261c; color: #fff; font-weight: bold; text-align: center; white-space: nowrap; }
+#numblitz .nb-go:hover { background: #6d3529; }
+/* Phones show these old pages zoomed out, so the bar needs larger letters there. */
 @media (max-device-width: 600px) {
-  #numblitz { right: 2vw; bottom: 2vw; left: 2vw; width: auto; font-size: 3.5vw; }
+  #numblitz { flex-direction: column; align-items: stretch; gap: 0.7em; padding: 0.9em; font-size: 3.5vw; }
+  #numblitz .nb-go { padding: 0.75em; font-size: 1.1em; }
 }
 @media print { #numblitz { display: none; } }
