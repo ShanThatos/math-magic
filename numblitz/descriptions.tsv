@@ -1,0 +1,214 @@
+# page	what it teaches, for search engines only
+about_me.htm	About the maker of Math Magic, a number sense state champion, and why this site of number sense tricks exists.
+algebra.htm	Advanced algebra on high school number sense tests: distance, slope, inverse functions, matrices, modular math, parabolas, vectors and more.
+algebra/asymptote.htm	How to find vertical and horizontal asymptotes and removable discontinuities of a rational function, step by step with worked examples.
+algebra/compound.htm	How to work out compound functions such as f(g(x)) quickly, with number sense examples solved step by step.
+algebra/distance.htm	The distance between two points: the formula, a shortcut with Pythagorean triples, and worked examples.
+algebra/imaginary.htm	Imaginary and complex numbers for number sense: powers of i and working with a + bi, with examples.
+algebra/inverse.htm	How to find the inverse of a function by switching x and y, with worked number sense examples.
+algebra/matrices.htm	How to multiply 2 x 2 matrices and find their determinants and inverses, step by step with examples.
+algebra/mod.htm	Modular math explained: what MOD means, how congruences work, and number sense problems solved step by step.
+algebra/parabola.htm	How to find the x-intercepts, y-intercept and vertex of a parabola, with worked examples.
+algebra/polar.htm	How to change polar coordinates to rectangular coordinates and back, with worked examples.
+algebra/slope.htm	The slope of a line through two points: the formula and worked examples, step by step.
+algebra/solve.htm	Two ways to solve two equations with two variables: substitution and elimination, step by step.
+algebra/vector.htm	Vectors for number sense tests, such as the dot product and cross product, with worked examples.
+approx/add_series.htm	How to estimate the sum of a list of numbers by rounding, as in problem 10 of a number sense test.
+approx/cube_roots.htm	How to estimate cube roots in your head within 5%, step by step with examples.
+approx/div_num.htm	Estimate division by special numbers by turning it into an easier multiplication, with a chart and examples.
+approx/e.htm	Approximate values of the powers of e to memorize for number sense estimation problems.
+approx/mult_3nums.htm	How to estimate the product of three numbers that are close together, step by step with examples.
+approx/mult_num.htm	Estimate multiplication by special numbers such as 125, 333 and 142857 by dividing instead, with a chart and examples.
+approx/multiply_2nums.htm	How to estimate the product of two large numbers by adding to one and subtracting from the other.
+approx/pi.htm	How to estimate powers of pi in your head, with easy values to remember and worked examples.
+approx/power.htm	How to estimate a number raised to a higher power by squaring and multiplying close numbers.
+approx/radian.htm	Estimate radians in degrees and degrees in radians: 1 radian is about 57 degrees, and 1 degree about .017 radians.
+approx/square_roots.htm	How to estimate square roots in your head within 5%, step by step with examples.
+approximate.htm	How to estimate on number sense tests: sums, products, division, square and cube roots, and powers of pi and e.
+base_manipulation.htm	Number bases explained, with tricks for changing, adding and multiplying numbers in other bases.
+base_manipulations/add_2_base.htm	How to add two numbers in a base other than 10, including when to carry, with worked examples.
+base_manipulations/base_10_b.htm	How to change a number from base 10 to any other base, writing the answer from left to right.
+base_manipulations/base_10_frac.htm	How to change a decimal in another base to a base 10 fraction, step by step with examples.
+base_manipulations/base_2_4.htm	The shortcut for changing base 2 to base 4: split the digits into pairs, with a table and examples.
+base_manipulations/base_2_8.htm	The shortcut for changing base 2 to base 8: split the digits into groups of three, with a table and examples.
+base_manipulations/base_3_9.htm	The shortcut for changing base 3 to base 9: split the digits into pairs, with a table and examples.
+base_manipulations/base_b_10.htm	How to change a number from any base to base 10, step by step with worked examples.
+base_manipulations/fraction_base_dec.htm	How to change a base 10 fraction or decimal to a decimal in another base, step by step.
+base_manipulations/mult_bases.htm	How to multiply two numbers in a base other than 10, step by step with examples.
+base_manipulations/remainder.htm	Find the remainder when a number in base b is divided by b - 1 by adding its digits, with examples.
+basic_memorization.htm	What to memorize for number sense tests: squares, cubes, primes, fractions and percents, conversions and Roman numerals.
+basic_memorization/conversions.htm	Basic conversions to know for number sense: distance, volume and weight, with examples.
+basic_memorization/cubes.htm	A list of cubes and higher powers to memorize for mental math and number sense tests.
+basic_memorization/divisible.htm	Divisibility rules for mental math: how to tell quickly whether one number divides another evenly.
+basic_memorization/fract_dec_percent.htm	A chart of common fractions with their decimals and percents to memorize for number sense tests.
+basic_memorization/order_operations.htm	The order of operations explained: which operation comes first, how to remember it, and examples.
+basic_memorization/prime.htm	Prime numbers explained, with a list of all primes from 2 to 100 to memorize.
+basic_memorization/roman.htm	A chart of Roman numerals and their values, and how to change them to regular numbers.
+basic_memorization/squares.htm	A list of square numbers to memorize for faster mental math on number sense tests.
+browse_test.htm	Number sense tricks in the order of the test: methods for questions 1-20, 21-40, 41-60 and 61-80.
+calculus.htm	Calculus on number sense tests: limits, derivatives, integrals, logarithms, and maximum and minimum values.
+calculus/derivatives.htm	Derivatives for number sense tests: what they mean, the basic rules, and worked examples.
+calculus/integral.htm	Basic integration for number sense tests: the rules for computing integrals, with worked examples.
+calculus/limits.htm	How to find limits quickly on number sense tests, including L'Hopital's rule, with examples.
+calculus/logs.htm	Logarithm rules for number sense: what log and ln mean, their properties, and worked examples.
+calculus/max_min.htm	How to find the maximum and minimum values of a polynomial with derivatives, step by step.
+conversions.htm	Convert units of distance, volume, speed, area, time, weight and temperature.
+downloads.htm	Number sense tests to download, including UIL tests by series and school year.
+fractions_decimals.htm	Tricks for adding, subtracting, multiplying, dividing and comparing fractions, and for changing decimals to fractions.
+fractions_decimals/a_ab.htm	A mental math trick for a whole number times a fraction with the same numerator, a x a/b.
+fractions_decimals/ab_ba.htm	A mental math trick for adding a fraction and its reciprocal, a/b + b/a, with worked examples.
+fractions_decimals/add_3_frac.htm	A shortcut for adding three fractions in the form 1/a + 1/ab + 1/ab^2, with worked examples.
+fractions_decimals/add_3_frac2.htm	A shortcut for adding three fractions whose denominators are products of consecutive numbers, such as 1/n(n+1).
+fractions_decimals/add_3_frac3.htm	A shortcut for adding three fractions in the form a/b + b/c + c/d, such as 1/2 + 2/3 + 3/4.
+fractions_decimals/add_sub_frac.htm	How to add and subtract fractions with a common denominator or by cross-multiplying, with examples.
+fractions_decimals/cal_frac.htm	A shortcut for fractions in the form b^2 / ((b - 1)^2 - 1), which reduce to b / (b - 2).
+fractions_decimals/cal_frac2.htm	A shortcut for fractions in the form b^2 / ((b + 1)^2 - 1), which reduce to b / (b + 2).
+fractions_decimals/comp_frac.htm	How to tell which of two fractions is larger by cross-multiplying, with worked examples.
+fractions_decimals/mult_mixed.htm	Multiply mixed numbers in your head when the whole numbers match and the fractions add to 1.
+fractions_decimals/mult_mixed2.htm	Multiply two mixed numbers with the same fraction in your head, step by step with examples.
+fractions_decimals/rep_dec1.htm	How to change repeating decimals such as .555... and .abab... to fractions, with worked examples.
+fractions_decimals/rep_dec2.htm	How to change decimals to fractions when only the last digit repeats, as in .abbb..., with examples.
+fractions_decimals/rep_dec3.htm	How to change decimals to fractions when only the last two digits repeat, as in .abcbcbc..., with examples.
+fractions_decimals/sub_3_frac.htm	A shortcut for subtracting fractions in the form 1/a - 1/ab - 1/ab^2, with worked examples.
+fun.htm	Small number programs for fun: how old you are, how long you have slept, and more.
+geometry.htm	Geometry on number sense tests: area, volume and angle formulas for circles, triangles, polygons and solids.
+geometry/circles.htm	Circles for number sense: radius, diameter, chords, area and circumference, with formulas and examples.
+geometry/cubes.htm	The surface area and volume of a cube: formulas to memorize and worked examples.
+geometry/cylinders.htm	The surface area and volume of a cylinder: formulas to memorize and worked examples.
+geometry/determine_tri.htm	How to find the largest or smallest whole number side that makes a triangle, or an acute or obtuse one.
+geometry/diagonals.htm	How to find the number of diagonals of a regular polygon with triangular numbers, with examples.
+geometry/ellipses.htm	Ellipses for number sense: foci, major and minor axis, formulas to memorize, and examples.
+geometry/int_ext_angles.htm	How to find the interior and exterior angles of a regular polygon, with formulas.
+geometry/parallel.htm	How to find the area of a parallelogram on number sense tests, with worked examples.
+geometry/polyhedrons.htm	Polyhedrons for number sense: the common ones, such as the tetrahedron and octahedron, and their faces.
+geometry/rect_solids.htm	The surface area and volume of a rectangular solid: formulas to memorize and worked examples.
+geometry/regions.htm	How many regions do lines divide a plane into? Formulas with triangular numbers and worked examples.
+geometry/spheres.htm	The surface area and volume of a sphere: formulas to memorize and worked examples.
+geometry/square_rectangle.htm	Area, perimeter and diagonal of squares and rectangles: formulas to memorize and worked examples.
+geometry/trapeziod.htm	The area of a trapezoid: the formula to memorize and worked number sense examples.
+geometry/triangles.htm	Triangles for number sense: isosceles, equilateral, acute and obtuse triangles, formulas and examples.
+index.html	Math Magic: number sense tricks and mental math methods for UIL and TMSCA tests, with examples for elementary, middle and high school.
+links.htm	Links to other websites about number sense and math contests.
+misc/cube_roots.htm	How to find exact cube roots in your head from the last digit and the size of the number.
+misc/definitions.htm	Definitions to know for number sense tests, such as the mean and geometric mean, with examples.
+misc/div_25.htm	Divide by 25 in your head: multiply by 4 and divide by 100, with decimal and percent examples.
+misc/div_40.htm	Divide by 40 in your head: multiply by 25 and divide by 1000, with decimal and percent examples.
+misc/div_9.htm	Divide by 9 in your head and write the answer as a mixed number by adding the digits.
+misc/div_factorial.htm	A shortcut for factorial problems in the form (n! - (n-2)!) / (n-1)!, with worked examples.
+misc/div_factorial2.htm	A shortcut for factorial problems in the form (n! + (n-2)!) / (n-1)!, with worked examples.
+misc/gcd.htm	How to find the GCD of two numbers, the largest number that divides both, with steps that make it easier.
+misc/heptagonal.htm	Heptagonal numbers 1, 7, 18, 34 and so on: the formula for the nth one, with worked examples.
+misc/hexagonal.htm	Hexagonal numbers 1, 6, 15, 28 and so on: the formula for the nth one, with worked examples.
+misc/lcm.htm	How to find the LCM (least common multiple) of two numbers, with steps that make it easier.
+misc/mult_8.htm	The pattern for multiplying consecutive digits by 8, such as 1234 x 8 + 4 = 9876.
+misc/mult_9.htm	The pattern for multiplying consecutive digits by 9, such as 1234 x 9 + 5 = 11111.
+misc/mult_9_2.htm	The pattern for multiplying decreasing digits by 9, such as 4321 x 9 - 1 = 38888.
+misc/octagonal.htm	Octagonal numbers 1, 8, 21, 40 and so on: the formula for the nth one, with worked examples.
+misc/pentagonal.htm	Pentagonal numbers 1, 5, 12, 22 and so on: the formula for the nth one, with worked examples.
+misc/percents.htm	How to solve percent problems on number sense tests, and what words such as "of" and "less than" mean.
+misc/poly.htm	Quadratic equations and polynomials for number sense: sum and product of the roots, the discriminant, and more.
+misc/polygonal.htm	Patterns in polygonal numbers, such as the difference of two in a row, with formulas and examples.
+misc/pos_int_div.htm	How to find how many positive divisors a number has from its prime factorization, with examples.
+misc/pos_int_div2.htm	How to find the sum of all positive divisors of a number from its prime factorization, with examples.
+misc/ratios.htm	How to solve ratio problems such as "5 is to 8 as 3 is to what?" with fractions, step by step.
+misc/rel_prime.htm	How many numbers less than a given number are relatively prime to it? The method with worked examples.
+misc/remainders.htm	How to find the remainder of an expression or function without working it all out, with examples.
+misc/reverses.htm	A trick for subtracting a number from its reverse, such as 634 - 436, with worked examples.
+misc/solve_tri.htm	How to solve x^2 - y^2 = a^3 where x and y are triangular numbers, step by step.
+misc/square_roots.htm	How to find exact square roots in your head from the last digit and the nearest easy squares.
+misc/triangular.htm	Triangular numbers 1, 3, 6, 10, 15 and so on: how to find the nth one and use them on number sense tests.
+miscellaneous.htm	More number sense tricks: GCD, LCM, percents, ratios, square and cube roots, remainders and polygonal numbers.
+multiply_numbers.htm	Mental math tricks for multiplying by specific numbers, such as 11, 25, 75, 101, 125 and 143.
+multiply_numbers/mult_1001.htm	Multiply by 1001 in your head by writing the number twice, as in 123 x 1001 = 123123, with variations.
+multiply_numbers/mult_101.htm	Multiply by 101 in your head by writing the number twice, as in 53 x 101 = 5353, with variations such as 203.
+multiply_numbers/mult_101101.htm	Multiply numbers below 91 by 101101 in your head: write the number, 11 times it, and the number again.
+multiply_numbers/mult_11.htm	Multiply any number by 11 in your head by adding neighboring digits, step by step with examples.
+multiply_numbers/mult_111.htm	Multiply by 111 in your head by adding up to three digits at a time, step by step with examples.
+multiply_numbers/mult_1111.htm	Multiply by 1111 in your head by adding up to four digits at a time, step by step with examples.
+multiply_numbers/mult_12-19.htm	Multiply by any number from 12 to 19 in your head with one method, step by step with examples.
+multiply_numbers/mult_125.htm	Multiply by 125 in your head: divide by 8 and use the remainder for the last three digits.
+multiply_numbers/mult_142857.htm	Multiply by 142857 in your head by dividing by 7, step by step with worked examples.
+multiply_numbers/mult_143.htm	Multiply multiples of 7 by 143 in your head: divide by 7 and multiply by 1001, as in 84 x 143 = 12012.
+multiply_numbers/mult_14443.htm	Multiply by 14443 in your head by dividing by 9 and using the remainder, step by step.
+multiply_numbers/mult_15.htm	Multiply by 15 in your head: add half of the number to itself and multiply by 10, as in 15 x 32 = 480.
+multiply_numbers/mult_167.htm	Multiply multiples of 6 by 167 in your head: divide by 6 and multiply by 1002, as in 72 x 167 = 12024.
+multiply_numbers/mult_25.htm	Multiply by 25 in your head: divide by 4 and let the remainder give the last two digits.
+multiply_numbers/mult_286.htm	Multiply multiples of 7 by 286 in your head: divide by 7, double, and multiply by 1001.
+multiply_numbers/mult_3367.htm	Multiply numbers below 100 by 3367 in your head by dividing by 3 and using 10101, with examples.
+multiply_numbers/mult_375.htm	Multiply by 375 in your head: divide by 8, multiply by 3 and then by 1000, as in 168 x 375 = 63000.
+multiply_numbers/mult_429.htm	Multiply multiples of 7 by 429 in your head: divide by 7, multiply by 3 and then by 1001.
+multiply_numbers/mult_5.htm	Multiply by 5 in your head: divide by 2 and multiply by 10, with examples for even and odd numbers.
+multiply_numbers/mult_50.htm	Multiply by 50 in your head: divide by 2 and multiply by 100, with examples for even and odd numbers.
+multiply_numbers/mult_572.htm	Multiply multiples of 7 by 572 in your head: divide by 7, multiply by 4 and then by 1001.
+multiply_numbers/mult_625.htm	Multiply by 625 in your head: divide by 8, multiply by 5 and then by 1000, as in 64 x 625 = 40000.
+multiply_numbers/mult_715.htm	Multiply multiples of 7 by 715 in your head: divide by 7, multiply by 5 and then by 1001.
+multiply_numbers/mult_75.htm	Multiply by 75 in your head: divide by 4, multiply by 3 and then by 100, with examples.
+multiply_numbers/mult_858.htm	Multiply multiples of 7 by 858 in your head: divide by 7, multiply by 6 and then by 1001.
+multiply_numbers/mult_875.htm	Multiply by 875 in your head: divide by 8, multiply by 7 and then by 1000, as in 88 x 875 = 77000.
+multiply_srat.htm	Mental math strategies for multiplying and squaring: FOIL, double and half, numbers near 100, and difference of squares.
+multiply_stategies/aa_10aa.htm	A shortcut for adding the squares of a number and 10 times it: 101 times the smaller square.
+multiply_stategies/aa_2aa.htm	A shortcut for adding the squares of a number and its double: 5 times the smaller square, as in 11^2 + 22^2 = 605.
+multiply_stategies/aa_3aa.htm	A shortcut for adding the squares of a number and 3 times it: 10 times the smaller square, as in 32^2 + 96^2 = 10240.
+multiply_stategies/aa_7aa.htm	A shortcut for adding the squares of a number and 7 times it: 50 times the smaller square, as in 6^2 + 42^2 = 1800.
+multiply_stategies/ab_bc.htm	Add two products that share a number, ab + bc, in your head by factoring: b(a + c), with examples.
+multiply_stategies/add_2_squares.htm	A shortcut for adding two special squares in your head by multiplying a smaller sum of squares by 101.
+multiply_stategies/add_consecutive_squares.htm	How to add the squares of two consecutive numbers in your head, with an easy case for multiples of 5.
+multiply_stategies/add_squares.htm	A shortcut for a^2 + b^2 - (a - b)^2, which is always 2ab, as in 9^2 + 3^2 - 6^2 = 54.
+multiply_stategies/diff_squares.htm	How to use the difference of two squares, a^2 - b^2 = (a + b)(a - b), for fast mental math, with examples.
+multiply_stategies/double_half.htm	The double and half method: double one number and halve the other to multiply in your head, as in 35 x 24 = 840.
+multiply_stategies/foil.htm	How to multiply two-digit numbers in your head with the FOIL method, step by step: 12 x 34 and 45 x 24.
+multiply_stategies/mult_end_5.htm	How to multiply two numbers that both end in 5 in your head, step by step with examples.
+multiply_stategies/mult_last_add_10.htm	Multiply two numbers with the same tens digit whose ones digits add to 10 in your head, with examples.
+multiply_stategies/mult_last_add_5.htm	Multiply two numbers with the same tens digit whose ones digits add to 5 in your head, with examples.
+multiply_stategies/mult_less_100.htm	Multiply two numbers just below 100 in your head by using their distance from 100, with examples.
+multiply_stategies/mult_less_1000.htm	Multiply two numbers just below 1000 in your head by using their distance from 1000, with examples.
+multiply_stategies/mult_more_100.htm	Multiply two numbers just above 100 in your head by multiplying and adding their ones digits, with examples.
+multiply_stategies/mult_more_1000.htm	Multiply two numbers just above 1000 in your head by multiplying and adding their ones digits, with examples.
+multiply_stategies/mult_more_less_100.htm	Multiply a number just above 100 by one just below 100 in your head, step by step with examples.
+multiply_stategies/mult_same_tens.htm	Multiply two numbers with the same tens digit in your head, step by step with examples.
+multiply_stategies/mult_tens_add_10.htm	Multiply two numbers with the same ones digit whose tens digits add to 10 in your head, with examples.
+multiply_stategies/product_4_nums.htm	A shortcut for the product of four consecutive numbers plus 1, which is always a perfect square.
+multiply_stategies/square_101a.htm	How to square multiples of 101, 102 and 103 in your head, step by step with examples.
+multiply_stategies/square_40-49.htm	Square any number from 40 to 49 in your head by using its distance from 50, with examples.
+multiply_stategies/square_5.htm	Square any number ending in 5 in your head: multiply the tens digit by the next number and write 25.
+multiply_stategies/square_50-59.htm	Square any number from 50 to 59 in your head: add 25 to the ones digit, then write its square.
+multiply_stategies/square_6.htm	How to square a number ending in 6 in your head, step by step with examples.
+multiply_stategies/square_7.htm	How to square a number ending in 7 in your head, step by step with examples.
+multiply_stategies/square_8.htm	How to square a number ending in 8 in your head, step by step with examples.
+multiply_stategies/square_9.htm	How to square a number ending in 9 in your head, step by step with examples.
+multiply_stategies/square_90-99.htm	Square any number from 90 to 99 in your head by using its distance from 100, with examples.
+multiply_stategies/square_num.htm	How to square any two-digit number in your head, step by step with examples.
+pdf.htm	All Math Magic number sense tricks as PDF files to print, from multiplying by 11 to calculus.
+probability.htm	Probability on number sense tests: coins, dice, cards, odds, factorials, combinations and permutations.
+probability/arrange.htm	How many ways can objects be arranged, taken r at a time? Permutations step by step, with examples.
+probability/balls.htm	Probability with colored balls, with and without replacement, step by step with examples.
+probability/binomial.htm	How to find a coefficient in a binomial expansion with combinations, step by step with examples.
+probability/cards.htm	The probability of drawing cards from a standard deck of 52, step by step with examples.
+probability/coins.htm	The probability of heads and tails when a coin is tossed several times, with a diagram and examples.
+probability/combinations.htm	Combinations explained: how they differ from permutations and how to compute them, with examples.
+probability/committee.htm	How many committees can be formed from a group of people? Combinations step by step, with examples.
+probability/dice.htm	Probability with one die or two dice, with a chart of all 36 outcomes and worked examples.
+probability/factorial.htm	Factorials explained: what n! means, the value of 0!, and how to simplify factorial problems.
+probability/permutations.htm	Permutations explained: how they differ from combinations and how to compute them, with examples.
+probability/prob_to_odds.htm	How to change a probability to odds, and the difference between the two, with examples.
+probability/words.htm	How many words or numbers can be made from a set of letters or digits? The method with examples.
+sequences.htm	Number sense tricks for sequences: adding whole numbers, odd numbers, squares and cubes, and finding the next or nth term.
+sequences/add_dec_finite.htm	A shortcut for adding 1/a + 1/a^2 + ... + 1/a^n, step by step with examples.
+sequences/add_factorial.htm	A shortcut for adding 1(1!) + 2(2!) + ... + n(n!): the sum is (n + 1)! - 1, with examples.
+sequences/add_infinite.htm	How to find the sum of an infinite geometric sequence with one formula, with worked examples.
+sequences/add_odd.htm	Add odd numbers 1 + 3 + 5 and so on in your head: the sum is the number of terms squared.
+sequences/add_seq_geo.htm	How to add evenly spaced numbers such as 4 + 8 + 12 + ... + 48 in your head, with examples.
+sequences/add_squ_1.htm	How to add the squares 1^2 + 2^2 + ... + n^2 in your head with one formula, with examples.
+sequences/cub_seq_1.htm	How to add the cubes 1^3 + 2^3 + ... + n^3 in your head by squaring a triangular number.
+sequences/inc_1.htm	How to add the numbers 1 + 2 + ... + n in your head with n(n + 1)/2, with examples.
+sequences/neg_cub.htm	A shortcut for adding and subtracting cubes in turn, 1^3 - 2^3 + 3^3 and so on, with examples.
+sequences/next_term.htm	How to find the next term of a sequence on number sense tests, such as Fibonacci, with examples.
+sequences/nth_term.htm	How to find the nth term of a sequence that grows by the same number each time, with examples.
+sequences/sub_dec_finite.htm	A shortcut for 1/a - 1/a^2 - ... - 1/a^n, step by step with examples.
+trig.htm	Trigonometry shortcuts for number sense tests: key values, radians and degrees, and Pythagorean triples.
+trig/basic_memorizations.htm	A table of sine, cosine and tangent values to memorize for number sense tests.
+trig/circumscribed.htm	How to find the radius of the circle around a right triangle: half of the hypotenuse, with examples.
+trig/definitions.htm	How to read the amplitude, period and shifts of a sine function from its equation, with examples.
+trig/inscribed.htm	How to find the radius of the circle inside a right triangle from its sides, with examples.
+trig/radian_degree.htm	How to change radians to degrees and degrees to radians, with worked examples.
+trig/triples.htm	Common Pythagorean triples to memorize, such as 3, 4, 5, and how to derive more from any number.
